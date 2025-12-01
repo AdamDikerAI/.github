@@ -1,0 +1,7 @@
+{
+  "name": "Deployment Workflow",
+  "description": "Automated deployment workflow for production releases",
+  "iconName": "rocket",
+  "categories": ["Deployment", "CD", "Production"],
+  "filePatterns": ["package.json$"]
+}
