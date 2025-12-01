@@ -1,0 +1,7 @@
+{
+  "name": "Continuous Integration Workflow",
+  "description": "Standard CI workflow for Node.js projects with linting, testing, and building",
+  "iconName": "github",
+  "categories": ["CI", "Node.js", "Testing"],
+  "filePatterns": ["package.json$"]
+}
